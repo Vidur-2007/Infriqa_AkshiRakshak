@@ -1,0 +1,246 @@
+{
+  "generatedAt": "2026-11-18T13:19:03.832Z",
+  "engineVersion": "0.3.0",
+  "modelVersion": "2026.11.18-a",
+  "datasets": [
+    {
+      "name": "synthetic-train",
+      "size": 2504,
+      "description": "Synthetic messages used to train the classifier"
+    },
+    {
+      "name": "synthetic-val",
+      "size": 548,
+      "description": "Synthetic messages used to choose settings"
+    },
+    {
+      "name": "synthetic-test",
+      "size": 527,
+      "description": "Held-out synthetic messages (whole template families), four languages"
+    },
+    {
+      "name": "handwritten",
+      "size": 0,
+      "description": "Messages written by the team, never used for training or tuning"
+    }
+  ],
+  "overall": {
+    "precision": 0.9669,
+    "recall": 0.9474,
+    "f1": 0.9571,
+    "accuracy": 0.9602,
+    "fpr": 0.0286,
+    "support": 527
+  },
+  "handwritten": null,
+  "configs": [
+    {
+      "name": "rules_only",
+      "metrics": {
+        "precision": 0.9535,
+        "recall": 0.498,
+        "f1": 0.6543,
+        "accuracy": 0.7533,
+        "fpr": 0.0214,
+        "support": 527
+      },
+      "n": 527
+    },
+    {
+      "name": "rules_model",
+      "metrics": {
+        "precision": 0.9635,
+        "recall": 0.8543,
+        "f1": 0.9056,
+        "accuracy": 0.9165,
+        "fpr": 0.0286,
+        "support": 527
+      },
+      "n": 527
+    },
+    {
+      "name": "full_no_ai",
+      "metrics": {
+        "precision": 0.9669,
+        "recall": 0.9474,
+        "f1": 0.9571,
+        "accuracy": 0.9602,
+        "fpr": 0.0286,
+        "support": 527
+      },
+      "n": 527
+    }
+  ],
+  "perCategory": [
+    {
+      "category": "bill_disconnection",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "courier_customs",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "digital_arrest",
+      "recall": 1,
+      "support": 27
+    },
+    {
+      "category": "fake_customer_care",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "fake_kyc",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "impersonation_govt",
+      "recall": 1,
+      "support": 9
+    },
+    {
+      "category": "investment_crypto",
+      "recall": 1,
+      "support": 24
+    },
+    {
+      "category": "job_task",
+      "recall": 0.9259,
+      "support": 27
+    },
+    {
+      "category": "loan_app",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "lottery_prize",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "malicious_apk",
+      "recall": 1,
+      "support": 9
+    },
+    {
+      "category": "otp_theft",
+      "recall": 1,
+      "support": 9
+    },
+    {
+      "category": "phishing_link",
+      "recall": 0.6667,
+      "support": 15
+    },
+    {
+      "category": "qr_receive",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "refund_cashback",
+      "recall": 1,
+      "support": 10
+    },
+    {
+      "category": "remote_access",
+      "recall": 1,
+      "support": 14
+    },
+    {
+      "category": "romance",
+      "recall": 0.3333,
+      "support": 9
+    },
+    {
+      "category": "upi_collect",
+      "recall": 1,
+      "support": 15
+    },
+    {
+      "category": "wrong_transfer",
+      "recall": 1,
+      "support": 9
+    }
+  ],
+  "perLang": [
+    {
+      "lang": "en",
+      "precision": 0.9881,
+      "recall": 0.9432,
+      "f1": 0.9651,
+      "support": 168
+    },
+    {
+      "lang": "hi",
+      "precision": 1,
+      "recall": 0.9077,
+      "f1": 0.9516,
+      "support": 145
+    },
+    {
+      "lang": "te",
+      "precision": 0.8814,
+      "recall": 0.963,
+      "f1": 0.9204,
+      "support": 114
+    },
+    {
+      "lang": "bn",
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "support": 100
+    }
+  ],
+  "fprGenuineBank": 0.0429,
+  "confusion": {
+    "labels": [
+      "scam",
+      "suspicious",
+      "no_signs"
+    ],
+    "matrix": [
+      [
+        125,
+        109,
+        13
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        272
+      ]
+    ]
+  },
+  "latency": {
+    "p50Ms": 0.15,
+    "p95Ms": 0.94
+  },
+  "statements": {
+    "injected": 6,
+    "caught": 6,
+    "falseFlagsPer100": 0
+  },
+  "notes": [
+    "Message numbers are for the held-out test split of the synthetic dataset (527 messages). A message counts as flagged when the verdict is \"scam\" or \"suspicious\".",
+    "Counting only the \"scam\" verdict as flagged: precision 100.0%, recall 50.6%, false-alarm rate 0.0%.",
+    "False-alarm rate on genuine bank, OTP and UPI messages (hard negatives): 4.3% of 140.",
+    "The training data is synthetic: every message was generated from templates written for this project. Expect lower numbers on real messages.",
+    "Scam category named correctly for 68.4% of the scams that were flagged.",
+    "The handwritten test set has not been added yet, so there is no result for it.",
+    "Statements: 6 of 6 planted scenarios flagged (5 with the expected anomaly type). The sample statements were written alongside the rules, so this is a check that they work, not an independent measure.",
+    "The AI second opinion was not part of this run.",
+    "Known weak spots in this run: weakest language te (F1 92%, precision 88.1%); scam types caught less than 80% of the time: romance 33.3%, phishing_link 66.7%."
+  ]
+}
