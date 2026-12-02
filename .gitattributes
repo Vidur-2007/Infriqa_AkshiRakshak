@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.gz binary
+*.traineddata binary
+packages/engine/assets/tesseract/** binary
+packages/engine/assets/tessdata/** binary
