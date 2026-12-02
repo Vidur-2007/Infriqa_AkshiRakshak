@@ -1,0 +1,16 @@
+{
+  "name": "@akshi/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./fixtures": "./src/fixtures.ts",
+    "./fixtures/*.json": "./fixtures/*.json",
+    "./schemas": "./src/schemas.ts"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "sideEffects": false
+}
