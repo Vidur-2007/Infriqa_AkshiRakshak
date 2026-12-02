@@ -1,0 +1,57 @@
+{
+  "name": "akshi-rakshak",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Akshi Rakshak — scam and fraud detector for Indian UPI users",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "eval"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web \"npm:dev:api\" \"npm run dev --workspaces --if-present\"",
+    "dev:api": "tsx scripts/dev-api.ts",
+    "build": "npm run build --workspaces --if-present",
+    "test": "vitest run",
+    "typecheck": "tsc -b && npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "eval": "npm run eval --workspaces --if-present",
+    "fixtures": "tsx scripts/build-fixtures.ts",
+    "campaign-samples": "tsx scripts/build-campaign-samples.ts",
+    "telegram:setup": "tsx scripts/telegram-setup.ts",
+    "ocr-assets": "tsx scripts/ocr-assets.ts",
+    "size": "tsx scripts/bundle-size.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "build:api": "tsx scripts/build-api.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.121",
+    "@ai-sdk/groq": "^4.0.84",
+    "@akshi/content": "*",
+    "@akshi/contracts": "*",
+    "@akshi/engine": "*",
+    "ai": "^7.0.173",
+    "tldts": "^7.5.2",
+    "undici": "^8.12.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.5",
+    "concurrently": "^10.0.7",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.72.2",
+    "vitest": "^5.1.0"
+  }
+}
