@@ -1,0 +1,14 @@
+{
+  "name": "@akshi/content",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./campaign-samples.json": "./src/campaign-samples.json"
+  },
+  "dependencies": {
+    "@akshi/contracts": "*"
+  }
+}
