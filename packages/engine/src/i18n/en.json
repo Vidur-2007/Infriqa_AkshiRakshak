@@ -1,0 +1,419 @@
+{
+  "signals": {
+    "URGENCY": {
+      "label": "Rushing you",
+      "detail": "Pushes you to act immediately so you do not stop to check."
+    },
+    "THREAT_BLOCK": {
+      "label": "Threat to block or cut a service",
+      "detail": "Threatens to block your account, SIM or power so you panic."
+    },
+    "THREAT_LEGAL": {
+      "label": "Legal threat",
+      "detail": "Mentions arrest, an FIR, a warrant or a police case to scare you."
+    },
+    "AUTHORITY_CLAIM": {
+      "label": "Claims to be an authority",
+      "detail": "Uses the name of the police, a regulator or a government department."
+    },
+    "SECRECY": {
+      "label": "Asks you to keep it secret",
+      "detail": "Tells you not to tell your family or your bank."
+    },
+    "STAY_ON_CALL": {
+      "label": "Keeps you on the call",
+      "detail": "Tells you not to hang up, or to stay on a video call."
+    },
+    "ASKS_OTP": {
+      "label": "Asks for your OTP",
+      "detail": "No bank, company or officer ever needs your OTP."
+    },
+    "ASKS_PIN": {
+      "label": "Asks for your PIN",
+      "detail": "Your UPI or ATM PIN is only for you, to send your own money."
+    },
+    "ASKS_CVV_PASSWORD": {
+      "label": "Asks for CVV or password",
+      "detail": "Real services never ask for your CVV or password."
+    },
+    "ASKS_REMOTE_APP": {
+      "label": "Asks for a screen-sharing app",
+      "detail": "Apps like AnyDesk let a stranger control your phone."
+    },
+    "APK_LINK": {
+      "label": "App file (APK) to install",
+      "detail": "An app installed from a link can read your messages and OTPs."
+    },
+    "RECEIVE_WITH_PIN": {
+      "label": "PIN to \"receive\" money",
+      "detail": "Entering your UPI PIN always sends money. You never need a PIN to receive money."
+    },
+    "COLLECT_REQUEST": {
+      "label": "Collect request",
+      "detail": "Approving a collect request takes money from your account."
+    },
+    "QR_TO_RECEIVE": {
+      "label": "QR to \"receive\" money",
+      "detail": "Scanning a QR is only for paying, never for receiving."
+    },
+    "ADVANCE_FEE": {
+      "label": "Asks for a fee first",
+      "detail": "Asks you to pay before you get a job, loan, prize or parcel."
+    },
+    "PRIZE_LOTTERY": {
+      "label": "Prize or lottery",
+      "detail": "Says you won a prize or lottery you never entered."
+    },
+    "TOO_GOOD_RETURNS": {
+      "label": "Returns too good to be true",
+      "detail": "Promises guaranteed or very high returns."
+    },
+    "TASK_JOB_PAYMENT": {
+      "label": "Paid online tasks",
+      "detail": "Offers money for easy online tasks. These usually end with you paying them."
+    },
+    "WRONG_TRANSFER_RETURN": {
+      "label": "\"Sent by mistake\" or refund",
+      "detail": "Asks you to return money \"sent by mistake\" or act on a refund."
+    },
+    "CUSTOMER_CARE_NUMBER": {
+      "label": "Unknown helpline number",
+      "detail": "Gives a \"customer care\" number in a message you did not expect."
+    },
+    "BANK_IMPERSONATION": {
+      "label": "Pretends to be a bank",
+      "detail": "Uses a bank name or KYC with an urgent account action."
+    },
+    "BRAND_MISMATCH": {
+      "label": "Doesn't match the brand",
+      "detail": "Claims to be a known brand, but the link or sender is not theirs."
+    },
+    "UPI_NAME_MISMATCH": {
+      "label": "Name doesn't match the UPI ID",
+      "detail": "The name claims a brand, but the UPI ID looks personal."
+    },
+    "PERSONAL_UPI_HANDLE": {
+      "label": "Personal UPI ID",
+      "detail": "A bank or business would not use a personal UPI ID."
+    },
+    "REPLY_TO_MISMATCH": {
+      "label": "Replies go elsewhere",
+      "detail": "Your reply would go to a different address than the sender."
+    },
+    "SUSPICIOUS_LINK": {
+      "label": "Suspicious link",
+      "detail": "The link is not an official site of the sender it names."
+    },
+    "LOOKALIKE_DOMAIN": {
+      "label": "Lookalike web address",
+      "detail": "The address imitates a real brand or bank."
+    },
+    "SHORTENED_URL": {
+      "label": "Shortened link",
+      "detail": "A short link hides where it really goes."
+    },
+    "IP_URL": {
+      "label": "Link is a number address",
+      "detail": "Real services use names, not raw number addresses."
+    },
+    "RISKY_TLD": {
+      "label": "Unusual web address ending",
+      "detail": "This ending is cheap and often used for scam sites."
+    },
+    "PUNYCODE": {
+      "label": "Disguised letters in the address",
+      "detail": "The address uses look-alike letters from other alphabets."
+    },
+    "NEW_DOMAIN": {
+      "label": "Very new website",
+      "detail": "This website was registered only recently."
+    },
+    "REDIRECT_CHAIN": {
+      "label": "Link redirects",
+      "detail": "The link jumps through several addresses."
+    },
+    "RISKY_ATTACHMENT": {
+      "label": "Risky attachment",
+      "detail": "Files like .apk, .exe or .html can install malware or open fake pages."
+    },
+    "PREFILLED_AMOUNT": {
+      "label": "Amount already filled in",
+      "detail": "The payment amount is already filled in for you."
+    },
+    "OBFUSCATION": {
+      "label": "Disguised wording",
+      "detail": "Words are split up or misspelt to get past filters."
+    },
+    "ESCALATION": {
+      "label": "Pressure builds up",
+      "detail": "The chat moves from a problem to a link, an app or a payment."
+    },
+    "KNOWN_INDICATOR": {
+      "label": "Reported before",
+      "detail": "This number, UPI ID or website appears in scam reports (sample data)."
+    },
+    "BLOCKLISTED": {
+      "label": "You blocked this",
+      "detail": "You added this to your block list."
+    },
+    "MODEL_PATTERN": {
+      "label": "Wording seen in scams",
+      "detail": "Wording seen in many scam messages."
+    },
+    "AI_FLAG": {
+      "label": "AI second opinion",
+      "detail": "The AI check flagged this part."
+    },
+    "SAFETY_ADVICE": {
+      "label": "Real safety advice",
+      "detail": "Genuine bank messages remind you never to share your OTP."
+    },
+    "OFFICIAL_DOMAIN": {
+      "label": "Official website",
+      "detail": "Every link goes to an official site of the brand it names."
+    }
+  },
+  "categories": {
+    "upi_collect": {
+      "name": "UPI collect-request trap",
+      "oneLiner": "A request that takes money when you enter your PIN."
+    },
+    "qr_receive": {
+      "name": "QR \"receive money\" trap",
+      "oneLiner": "A QR code that pays the scammer when you scan it."
+    },
+    "fake_kyc": {
+      "name": "Fake KYC update",
+      "oneLiner": "A fake warning that your account will be blocked without KYC."
+    },
+    "bill_disconnection": {
+      "name": "Bill disconnection threat",
+      "oneLiner": "A fake warning that your power, gas or phone will be cut."
+    },
+    "digital_arrest": {
+      "name": "\"Digital arrest\"",
+      "oneLiner": "Fake police or officials who threaten arrest over a call."
+    },
+    "courier_customs": {
+      "name": "Courier or customs scam",
+      "oneLiner": "A fake parcel problem that needs a fee or your details."
+    },
+    "job_task": {
+      "name": "Task or job scam",
+      "oneLiner": "Easy online work that ends with you paying them."
+    },
+    "investment_crypto": {
+      "name": "Investment or crypto scam",
+      "oneLiner": "Promises of guaranteed high returns that do not exist."
+    },
+    "loan_app": {
+      "name": "Loan app scam",
+      "oneLiner": "Instant loans with hidden fees or harassment."
+    },
+    "lottery_prize": {
+      "name": "Lottery or prize scam",
+      "oneLiner": "A prize you never entered that needs a fee first."
+    },
+    "fake_customer_care": {
+      "name": "Fake customer care",
+      "oneLiner": "A fake helpline that asks for access to your phone or a payment."
+    },
+    "refund_cashback": {
+      "name": "Refund or cashback scam",
+      "oneLiner": "A fake refund that makes you pay instead."
+    },
+    "wrong_transfer": {
+      "name": "\"Sent by mistake\" scam",
+      "oneLiner": "A request to return money that was never really sent."
+    },
+    "malicious_apk": {
+      "name": "Harmful app (APK)",
+      "oneLiner": "An app file that can read your messages and OTPs."
+    },
+    "remote_access": {
+      "name": "Screen-sharing scam",
+      "oneLiner": "An app that lets a stranger control your phone."
+    },
+    "otp_theft": {
+      "name": "OTP theft",
+      "oneLiner": "An attempt to get the one-time code that approves payments."
+    },
+    "romance": {
+      "name": "Romance scam",
+      "oneLiner": "A friendship or relationship that turns into requests for money."
+    },
+    "impersonation_govt": {
+      "name": "Government impersonation",
+      "oneLiner": "Someone pretending to be a government department."
+    },
+    "phishing_link": {
+      "name": "Phishing link",
+      "oneLiner": "A fake website that steals logins or card details."
+    },
+    "other": {
+      "name": "Other scam",
+      "oneLiner": "Shows signs of a scam that does not fit a common pattern."
+    }
+  },
+  "actions": {
+    "decline_request": {
+      "label": "Decline the request",
+      "body": "In your UPI app, tap Decline. Never enter your PIN to receive money."
+    },
+    "block_sender": {
+      "label": "Block the sender",
+      "body": "Block the number or UPI ID. Akshi Rakshak will also warn you if it appears again."
+    },
+    "do_not_click": {
+      "label": "Don't open the link",
+      "body": "Do not tap the link or type any details on that site."
+    },
+    "do_not_pay": {
+      "label": "Don't pay",
+      "body": "Do not send money, scan a QR or approve any request."
+    },
+    "do_not_share_otp": {
+      "label": "Don't share any OTP",
+      "body": "No bank, company or officer ever needs your OTP or PIN."
+    },
+    "do_not_install": {
+      "label": "Don't install the app",
+      "body": "Do not install apps from links or share your screen."
+    },
+    "end_call": {
+      "label": "End the call",
+      "body": "Hang up. Real officials never threaten arrest over a phone or video call."
+    },
+    "verify_official": {
+      "label": "Check with the official source",
+      "body": "Use the number on your card or the official app or website, not the one in the message."
+    },
+    "report_chakshu": {
+      "label": "Report on Chakshu",
+      "body": "Report the suspicious call or message on Sanchar Saathi (Chakshu)."
+    },
+    "report_1930": {
+      "label": "Call 1930",
+      "body": "If money left your account, call the cyber crime helpline 1930 right away."
+    },
+    "report_cybercrime_portal": {
+      "label": "Report at cybercrime.gov.in",
+      "body": "File a complaint on the National Cyber Crime Reporting Portal."
+    },
+    "call_bank": {
+      "label": "Call your bank",
+      "body": "Use the number on your card or in your bank's official app."
+    },
+    "warn_family": {
+      "label": "Warn your family",
+      "body": "Share a warning so others do not fall for the same message."
+    },
+    "emergency": {
+      "label": "I already paid or shared details",
+      "body": "Open the emergency checklist now. Acting fast matters."
+    },
+    "no_action_needed": {
+      "label": "No action needed",
+      "body": "No warning signs found. Still, never share your OTP or PIN with anyone."
+    }
+  },
+  "stages": {
+    "read": "Reading the message",
+    "ocr": "Reading the screenshot",
+    "links": "Checking links and UPI IDs",
+    "patterns": "Looking for scam patterns",
+    "model": "Comparing with known scams",
+    "ai": "Getting an AI second opinion"
+  },
+  "templates": {
+    "noSigns": "No warning signs found. Still, never share your OTP or PIN with anyone.",
+    "reasons": "Warning signs: {reasons}.",
+    "listSep": ", ",
+    "genericLead": "This shows signs of a scam.",
+    "pinTruth": "Entering your UPI PIN always sends money from your account. You never need a PIN to receive money.",
+    "qrPayee": "This QR pays {pa} (shown as \"{pn}\").",
+    "qrPayeeNoName": "This QR pays {pa}.",
+    "qrWebsite": "This QR opens a website, not a payment.",
+    "claimBrand": "Says it is from {brand}",
+    "realityLink": "Link goes to {domain}, not {official}",
+    "realityLinkUnknown": "Link goes to {domain}, which is not an official {brand} website",
+    "realityLinkAge": "{reality}, registered {days} days ago",
+    "realityUpiPersonal": "Money would go to {upi}, a personal UPI ID",
+    "realityPhonePersonal": "Asks you to call {phone}, a personal mobile number",
+    "claimLookalike": "Looks like {brand}'s website",
+    "realityLookalike": "The address is {domain}, not {official}",
+    "claimReceive": "You will receive {amount}",
+    "claimReceiveMoney": "You will receive money",
+    "realityPinSends": "Approving this request sends {amount} from your account to {upi}",
+    "realityPinSendsMoney": "Entering your UPI PIN sends money from your account",
+    "claimPayeeName": "Payee shows as \"{name}\"",
+    "realityPayeeUpi": "Money goes to {upi}, a personal UPI ID",
+    "claimQrNote": "Note says \"{note}\"",
+    "realityQrPays": "Paying this QR sends {amount} from your account",
+    "realityQrPaysMoney": "Paying this QR sends money from your account",
+    "claimQrPayment": "Looks like a payment QR",
+    "realityQrWebsite": "It opens the website {domain}",
+    "claimRequester": "Requester calls itself \"{name}\"",
+    "realityRequesterPersonal": "{upi} is a personal UPI ID, not an official account",
+    "evidenceLink": "Link domain {domain} is not an official {brand} domain",
+    "evidenceUpi": "Uses the personal UPI ID {upi}",
+    "evidencePhone": "Gives the personal mobile number {phone}",
+    "claimSender": "Sender: {domain}",
+    "realitySender": "Sent from {domain}, not {official}",
+    "realitySenderUnknown": "Sent from {domain}, which is not an official {brand} address",
+    "realityReplyTo": "Replies go to {domain}",
+    "evidenceSender": "Sender domain {domain} is not an official {brand} domain",
+    "whatUpi": "UPI ID",
+    "whatPhone": "number",
+    "whatUrl": "website",
+    "lookupReported": "This {what} appears in {reports} scam reports ({category}, sample data).",
+    "lookupBlocked": "You blocked this {what} earlier.",
+    "lookupClean": "No reports found for this {what} in our sample list. That does not prove it is genuine, so check before you pay or share anything.",
+    "faqNotCovered": "Our guide does not cover this yet. If money left your account, call 1930 or report at cybercrime.gov.in.",
+    "realityPinSendsAmount": "Entering your UPI PIN sends {amount} from your account. A PIN never brings money in.",
+    "realityPinSendsAmountTo": "Entering your UPI PIN sends {amount} from your account to {upi}",
+    "claimAuthority": "Says it is from the police, a court or a government agency",
+    "realityAuthorityUpi": "Asks for money to {upi}, a personal UPI ID. Police and courts do not ask you to pay fines or bail to a personal UPI ID.",
+    "realityAuthorityCall": "Keeps you on the call and tells you to keep it secret. There is no \"digital arrest\" in Indian law.",
+    "realityAuthorityPhone": "Gives {phone}, a personal mobile number that could not be verified as official"
+  },
+  "story": {
+    "lead": "How this scam works: {steps}.",
+    "steps": {
+      "BANK_IMPERSONATION": "pretends to be your bank",
+      "AUTHORITY_CLAIM": "claims to be police or an official",
+      "BRAND_MISMATCH": "pretends to be a known company",
+      "CUSTOMER_CARE_NUMBER": "poses as customer care",
+      "PRIZE_LOTTERY": "promises a prize",
+      "TOO_GOOD_RETURNS": "promises big returns",
+      "TASK_JOB_PAYMENT": "offers easy paid work",
+      "WRONG_TRANSFER_RETURN": "says money was sent to you by mistake",
+      "THREAT_LEGAL": "threatens arrest or legal action",
+      "THREAT_BLOCK": "threatens to block your account",
+      "SECRECY": "tells you to keep it secret",
+      "STAY_ON_CALL": "keeps you on the call",
+      "URGENCY": "rushes you",
+      "ASKS_REMOTE_APP": "asks you to install a screen-sharing app",
+      "APK_LINK": "sends an app file to install",
+      "LOOKALIKE_DOMAIN": "sends a link to a fake website",
+      "SUSPICIOUS_LINK": "sends a risky link",
+      "RECEIVE_WITH_PIN": "asks for your UPI PIN to \"receive\" money",
+      "QR_TO_RECEIVE": "asks you to scan a QR to \"receive\" money",
+      "ASKS_OTP": "asks for your OTP",
+      "ASKS_PIN": "asks for your UPI PIN",
+      "ASKS_CVV_PASSWORD": "asks for your card details or password",
+      "COLLECT_REQUEST": "sends a request that takes money",
+      "ADVANCE_FEE": "asks you to pay a fee first",
+      "PERSONAL_UPI_HANDLE": "asks you to pay a personal UPI ID"
+    },
+    "tactics": {
+      "fear": "Fear",
+      "urgency": "Artificial urgency",
+      "authority": "Authority pressure",
+      "secrecy": "Secrecy and isolation",
+      "reward": "Reward bait",
+      "false_guarantee": "False guarantees",
+      "payment_trick": "Payment-direction trick"
+    }
+  }
+}
