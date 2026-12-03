@@ -1,0 +1,121 @@
+{
+  "byCategory": [
+    {
+      "category": "job_task",
+      "count": 133
+    },
+    {
+      "category": "digital_arrest",
+      "count": 123
+    },
+    {
+      "category": "upi_collect",
+      "count": 113
+    },
+    {
+      "category": "fake_kyc",
+      "count": 113
+    },
+    {
+      "category": "bill_disconnection",
+      "count": 113
+    },
+    {
+      "category": "phishing_link",
+      "count": 113
+    },
+    {
+      "category": "investment_crypto",
+      "count": 104
+    },
+    {
+      "category": "otp_theft",
+      "count": 90
+    },
+    {
+      "category": "romance",
+      "count": 90
+    },
+    {
+      "category": "qr_receive",
+      "count": 81
+    },
+    {
+      "category": "loan_app",
+      "count": 81
+    },
+    {
+      "category": "wrong_transfer",
+      "count": 81
+    },
+    {
+      "category": "courier_customs",
+      "count": 72
+    },
+    {
+      "category": "lottery_prize",
+      "count": 72
+    },
+    {
+      "category": "fake_customer_care",
+      "count": 72
+    },
+    {
+      "category": "refund_cashback",
+      "count": 72
+    },
+    {
+      "category": "malicious_apk",
+      "count": 72
+    },
+    {
+      "category": "remote_access",
+      "count": 72
+    },
+    {
+      "category": "impersonation_govt",
+      "count": 72
+    }
+  ],
+  "byLang": [
+    {
+      "lang": "en",
+      "count": 466
+    },
+    {
+      "lang": "hi",
+      "count": 465
+    },
+    {
+      "lang": "te",
+      "count": 404
+    },
+    {
+      "lang": "bn",
+      "count": 404
+    }
+  ],
+  "byChannel": [
+    {
+      "channel": "whatsapp",
+      "count": 773
+    },
+    {
+      "channel": "sms",
+      "count": 612
+    },
+    {
+      "channel": "call",
+      "count": 228
+    },
+    {
+      "channel": "telegram",
+      "count": 111
+    },
+    {
+      "channel": "email",
+      "count": 15
+    }
+  ],
+  "sampleData": true
+}
