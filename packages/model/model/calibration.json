@@ -1,0 +1,13 @@
+{
+  "version": "2026.11.18-a",
+  "thresholds": {
+    "scam": 70,
+    "suspicious": 40
+  },
+  "fusion": {
+    "rules": 0.3,
+    "model": 0.35,
+    "links": 0.35
+  },
+  "aiBlend": 0.2
+}
