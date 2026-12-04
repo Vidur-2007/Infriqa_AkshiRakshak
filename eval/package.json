@@ -1,0 +1,21 @@
+{
+  "name": "@akshi/eval",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "eval": "tsx src/run.ts",
+    "errors": "tsx src/errors.ts",
+    "calibrate": "tsx src/calibrate.ts",
+    "typecheck": "tsc -b",
+    "reliability": "tsx src/reliability.ts"
+  },
+  "dependencies": {
+    "@akshi/content": "*",
+    "@akshi/contracts": "*",
+    "@akshi/engine": "*",
+    "@akshi/insights": "*",
+    "@akshi/model": "*",
+    "zod": "^4.6.7"
+  }
+}
