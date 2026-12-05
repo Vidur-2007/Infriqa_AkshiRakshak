@@ -1,0 +1,21 @@
+/*
+ * Self-hosted fonts via Fontsource (SPEC.md §4), so the app looks the same offline. Each face has
+ * unicode-range subsets: a browser downloads only the scripts the page shows. font-display: swap
+ * is Fontsource's default.
+ *
+ * Design (2026-11-20): Instrument Serif for headings, Inter Tight for text, Space Grotesk for the
+ * scam-pattern cards, Space Mono for scores, IDs and labels. Indic text uses Noto Sans.
+ */
+@import '@fontsource/instrument-serif/400.css';
+@import '@fontsource/instrument-serif/400-italic.css';
+@import '@fontsource-variable/inter-tight/wght.css';
+@import '@fontsource-variable/space-grotesk/wght.css';
+@import '@fontsource/space-mono/400.css';
+@import '@fontsource/space-mono/700.css';
+
+@import '@fontsource/noto-sans-devanagari/devanagari-400.css';
+@import '@fontsource/noto-sans-devanagari/devanagari-600.css';
+@import '@fontsource/noto-sans-telugu/telugu-400.css';
+@import '@fontsource/noto-sans-telugu/telugu-600.css';
+@import '@fontsource/noto-sans-bengali/bengali-400.css';
+@import '@fontsource/noto-sans-bengali/bengali-600.css';
