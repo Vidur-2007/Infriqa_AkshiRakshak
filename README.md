@@ -8,7 +8,7 @@
 
 **AI for finance**
 
-[**Live app**](https://akshi-rakshak.vercel.app) · [**1-minute intro**](https://akshi-rakshak.vercel.app/video/akshi-rakshak.mp4) · [**Proof page (our measured results)**](https://akshi-rakshak.vercel.app/proof) · [**API health**](https://akshi-rakshak.vercel.app/api/health) · [**60-second tour**](https://akshi-rakshak.vercel.app/tour) · [**Full feature list (PDF)**](docs/akshi-rakshak-feature-list.pdf)
+[**Live app**](https://akshi-rakshak.vercel.app) · [**Demo video (5 min)**](https://drive.google.com/file/d/1sMioioNXDy5U3xnM3syM0EzKM_i20y0r/view?usp=sharing) · [**1-minute intro**](https://akshi-rakshak.vercel.app/video/akshi-rakshak.mp4) · [**Proof page (our measured results)**](https://akshi-rakshak.vercel.app/proof) · [**API health**](https://akshi-rakshak.vercel.app/api/health) · [**60-second tour**](https://akshi-rakshak.vercel.app/tour) · [**Full feature list (PDF)**](docs/akshi-rakshak-feature-list.pdf)
 
 ![TypeScript](https://img.shields.io/badge/Engine-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/UI-React%2019-61DAFB?logo=react&logoColor=black)
@@ -24,7 +24,7 @@
 
 [![Akshi Rakshak in 1 minute: a flood of messages, a fake KYC SMS scored Scam 95, the UPI PIN trap, SOS and 1930](docs/videos/akshi-rakshak-intro.gif)](https://akshi-rakshak.vercel.app/video/akshi-rakshak.mp4)
 
-_Plays here without sound · click it to watch with sound (58 s)_
+_Plays here without sound · click it to watch with sound (58 s)_ · **[▶ Full demo video (5 min)](https://drive.google.com/file/d/1sMioioNXDy5U3xnM3syM0EzKM_i20y0r/view?usp=sharing)**
 
 </div>
 
@@ -523,6 +523,8 @@ Vercel (Hobby plan): import the repository, framework "Other", root directory = 
 ---
 
 ## 10. Demo walkthrough
+
+**Watch first:** the [5-minute demo video](https://drive.google.com/file/d/1sMioioNXDy5U3xnM3syM0EzKM_i20y0r/view?usp=sharing) ([copy in this repo](AkshiRakshak.mp4)) walks through the main checks.
 
 No accounts needed. Open [akshi-rakshak.vercel.app](https://akshi-rakshak.vercel.app), or [`/tour`](https://akshi-rakshak.vercel.app/tour) for a 60-second guided tour. `/?demo=1` resets to a clean demo state.
 
