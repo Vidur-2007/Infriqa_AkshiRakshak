@@ -6,7 +6,9 @@
 
 **"The eye that protects": a scam and fraud checker for UPI users in India, that runs on your phone, offline, in four languages**
 
-**AI for finance**
+**Infriqa: Design. Build. Operate. Challenge · AI Engineering**
+
+[**Infriqa submission: problem, solution, architecture and operations**](docs/INFRIQA_SUBMISSION.md)
 
 [**Live app**](https://akshi-rakshak.vercel.app) · [**Demo video (5 min)**](https://drive.google.com/file/d/1sMioioNXDy5U3xnM3syM0EzKM_i20y0r/view?usp=sharing) · [**1-minute intro**](https://akshi-rakshak.vercel.app/video/akshi-rakshak.mp4) · [**Proof page (our measured results)**](https://akshi-rakshak.vercel.app/proof) · [**API health**](https://akshi-rakshak.vercel.app/api/health) · [**60-second tour**](https://akshi-rakshak.vercel.app/tour) · [**Full feature list (PDF)**](docs/akshi-rakshak-feature-list.pdf)
 
@@ -460,8 +462,8 @@ Every screen, reason and action is in English, हिन्दी, తెలు�
 - Optional free accounts: [Groq](https://console.groq.com), [Google AI Studio](https://aistudio.google.com), [Upstash](https://upstash.com)
 
 ```bash
-git clone https://github.com/Vidur-2007/AkshiRakshak.git
-cd AkshiRakshak
+git clone https://github.com/Vidur-2007/Infriqa_AkshiRakshak.git
+cd Infriqa_AkshiRakshak
 npm install
 npm run dev          # web app + local API (app: http://localhost:5173, API: http://localhost:3001/api)
 ```
@@ -617,7 +619,7 @@ Hindi, Telugu and Bengali text was drafted with AI help and is being reviewed by
 ## 14. Repository structure
 
 ```
-AkshiRakshak/
+Infriqa_AkshiRakshak/
 ├─ apps/web/                React web app (PWA)
 │  ├─ src/pages/            Scan, Analysis, modules, Network, Learn, SOS, Proof, Settings
 │  ├─ src/components/       analysis, scan, modules, statements, elder, shell, ui
